@@ -38,9 +38,7 @@ Sanity-check the API: open `https://cryptolens-api.onrender.com/api/health`; it 
 1. Vercel > **Add New > Project**, then import this repo.
 2. The root [`vercel.json`](vercel.json) builds `frontend/` and outputs
    `frontend/dist`, so there's no need to touch the multi-service prompt.
-3. Add **Environment Variables** (Project > Settings > Environment Variables),
-   using your Render URLs from step 1:
-
+3. Addd
    | Name | Value |
    |---|---|
    | `VITE_API_BASE` | `https://cryptolens-api.onrender.com/api` |
